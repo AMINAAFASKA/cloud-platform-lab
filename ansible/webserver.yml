@@ -1,6 +1,6 @@
 ---
 - name: Install and start a web server
-  hosts: localhost
+  hosts: webservers
   connection: local
   become: true
   tasks:
